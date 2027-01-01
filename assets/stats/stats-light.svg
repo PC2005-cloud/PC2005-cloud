@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ppc's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 7549, Total Commits  : 12129, Total PRs: 51, Total Issues: 6, Contributed to (last year): 45</desc>
+        <desc id="descId">Total Stars Earned: 7566, Total Commits  : 12129, Total PRs: 51, Total Issues: 6, Contributed to (last year): 44</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 72.31653361841884;
+        stroke-dashoffset: 72.31530319624015;
       }
     }
   
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >7.5k</text>
+      >7.6k</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >45</text>
+      >44</text>
     </g>
   </g>
     </svg>
